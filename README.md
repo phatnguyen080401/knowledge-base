@@ -44,14 +44,14 @@ flowchart LR
 
 | Workflow | Skill | What happens |
 | --- | --- | --- |
-| **Ingest** | `wiki-ingest` | A file in `raw/` or a URL → read it in full → split into concepts → **search the vault first** → create new notes and link them both ways → archive the source → update index and log |
+| **Ingest** | `wiki-ingest` | A file in `raw/` or a URL (a paper is downloaded as its PDF) → read it in full → split into concepts → **search the vault first** → create new notes and link them both ways → archive the source → update index and log |
 | **Create** | `wiki-create` | A note you ask for directly with no source file: search, then create or expand the existing page |
 | **Answer** | `wiki-query` | Check `hot.md` for a route from a past question, else read `INDEX.md` → read only the sections needed → answer **with citations** → file anything new back |
 | **Maintain** | `wiki-maintain` | Rename, move, merge, split, or delete — every inbound link repointed, index and log kept in sync |
 | **Lint** | `wiki-lint` | Structural and semantic audit of the whole vault, reported before anything is fixed |
 | **Resolve** | `wiki-resolve` | Close open questions, fact-check stale claims, and expand stubs from cited sources |
 
-Two more skills support these: `tag-taxonomy` (the controlled tag vocabulary that also decides a note's folder) and `git-commit-helper` (commit messages derived from the diff).
+Three more skills support these: `tag-taxonomy` (the controlled tag vocabulary that also decides a note's folder), `wiki-audit-trail` (the exact formats of `log.md` and `INDEX.md`, read by the other skills rather than invoked), and `git-commit-helper` (commit messages derived from the diff).
 
 The answer workflow is the one most systems skip. Here, answering is a *write* operation: if the answer synthesized two pages into something neither contained, that synthesis becomes a page. An insight left in chat history is an insight lost.
 
@@ -104,7 +104,7 @@ The folder rules and the note format are defined once, in [`AGENTS.md`](AGENTS.m
 
 ### Setup
 
-Claude Code, Gemini CLI, and GitHub Copilot each look for skills in their own folder: `.claude/skills/`, `.gemini/skills/`, and `.github/skills/`. These folders are per-user and git-ignored, so after cloning, run the setup script with the agent you use to link `.skill/` there and get the skills as slash commands (`/wiki-create`, `/wiki-query`, …). Pass `CLAUDE`, `GEMINI`, or `COPILOT`; run it again for each extra agent.
+Claude Code, Gemini CLI, and GitHub Copilot each look for skills in their own folder: `.claude/skills/`, `.gemini/skills/`, and `.github/skills/`. These folders are per-user and git-ignored, so after cloning, run the setup script with the agent you use to link `.skill/` there and get the skills as slash commands (`/wiki-create`, `/wiki-query`, …; all but `wiki-audit-trail`). Pass `CLAUDE`, `GEMINI`, or `COPILOT`; run it again for each extra agent.
 
 ```bash
 # macOS / Linux / WSL
@@ -138,7 +138,7 @@ A handful of constraints in `AGENTS.md` do the real work:
 - **Never fabricate.** Only what the source or the user states, or well-established general knowledge. Inference is labelled as inference; ambiguity gets a question, not a guess.
 - **Idempotent ingestion.** Processing the same source twice must not change the vault the second time.
 - **Atomic transactions.** A task is done when the note, its wikilinks, the index, *and* the log are all consistent.
-- **Guardrails.** Deleting notes, wholesale overwrites, bulk edits across more than ~10 notes, rewriting log history, and `git push` all require explicit approval.
+- **Guardrails.** Deleting notes or archived sources, wholesale overwrites, bulk edits across more than ~10 notes, rewriting log history, structural changes such as a new domain folder, and `git push` all require explicit approval.
 
 ---
 
