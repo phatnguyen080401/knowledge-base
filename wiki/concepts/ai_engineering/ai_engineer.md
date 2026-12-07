@@ -2,7 +2,7 @@
 title: AI Engineer
 tags: [ai-engineering, llm-applications, model-operations, in-context-learning, retrieval-augmentation, overview]
 created: 2026-10-23 10:53:38
-updated: 2026-11-12 21:50:31
+updated: 2026-12-07 21:53:31
 ---
 
 # AI Engineer
@@ -191,6 +191,7 @@ grows, and the AI engineer is usually the one left holding the end-to-end behavi
 - [[concepts/ai_engineering/embeddings|Embeddings]] — the representation behind semantic search; choosing and migrating the model is a long-lived decision this role owns
 - [[concepts/databases/vector_database|Vector Database]] — the retrieval engine whose index recall and permission filtering the role must tune and secure
 - [[concepts/ai_engineering/model_context_protocol|Model Context Protocol (MCP)]] — the standard for wiring tools and data to a model, and the boundary where tool privileges are enforced
+- [[concepts/ai_engineering/ai_guardrails|AI Guardrails]] — the input, output, and tool-call checks this role puts around every model call, and why detection alone cannot stop prompt injection
 - [[concepts/software_architecture/software_architecture|Software Architecture]] — the structural discipline the role applies; a model is one more component with a contract, a failure mode, and a cost
 - [[concepts/software_architecture/api_integration_protocols|API and Integration Protocols]] — how a model-backed feature is exposed, including streaming partial output to a client
 - [[concepts/software_architecture/concurrency_and_parallelism|Concurrency and Parallelism]] — model calls are I/O-bound and slow, so the execution model decides how many concurrent requests a service can carry

@@ -1,5 +1,7 @@
 # Activity Log
 
+- **2026-12-07 21:53:31** · maintain · Created `[[concepts/ai_engineering/ai_guardrails]]` — how runtime rails wrap a model (rail positions, detector families, on-fail actions, defence in depth), a tools table, and Python examples (the framework-free one tested); linked from the AI Engineer and Prompt Engineering notes.
+
 - **2026-12-07 21:44:20** · maintain · Expanded `[[concepts/data_engineering/schema_evolution]]` — added a worked Avro example, per-format code, mode and enforcement-point trade-offs, strategies for resolving breaking changes, and a failure-and-fix table, per user.
 
 - **2026-12-07 21:39:03** · maintain · Created `[[concepts/data_engineering/schema_evolution]]` — backward vs. forward compatibility, which changes each allows, transitivity, and how formats and table formats implement it; linked from the SemVer and Kafka notes.

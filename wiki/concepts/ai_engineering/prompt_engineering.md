@@ -2,7 +2,7 @@
 title: Prompt Engineering
 tags: [ai-engineering, llm-applications, in-context-learning]
 created: 2026-10-29 18:52:09
-updated: 2026-11-12 21:50:31
+updated: 2026-12-07 21:53:31
 ---
 
 # Prompt Engineering
@@ -126,6 +126,7 @@ formula, reasoning models, and the faithfulness caveat are covered in
 - [[concepts/ai_engineering/chain_of_thought|Chain-of-Thought (CoT) Prompting]] — the reasoning technique split out of this note: variants, formulas, reasoning models, faithfulness
 - [[concepts/ai_engineering/retrieval_as_reasoning_self_evolving_agent_native_retrieval_via_llm_wiki|Retrieval-Augmented Generation (RAG)]] — supplies the context section of the prompt, and the fix when the model lacks facts rather than instructions
 - [[concepts/ai_engineering/model_context_protocol|Model Context Protocol (MCP)]] — how tools and data are wired into a model's context, where tool descriptions act as prompts too
+- [[concepts/ai_engineering/ai_guardrails|AI Guardrails]] — the enforcement layer around the model for the rules a system prompt can only request
 
 ## References
 
