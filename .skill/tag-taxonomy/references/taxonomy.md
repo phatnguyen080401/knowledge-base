@@ -12,7 +12,7 @@ Every tag name, for choosing candidates; grep a candidate's row below for its Co
 - **domain:** ai-engineering, cloud-computing, data-architecture, data-engineering, data-governance, data-structures, databases, devops, identity-and-access, linux, machine-learning, software-architecture, version-control
 - **topic:** access-management, ai-safety, api-protocols, architecture-patterns, concurrency, cost-management, data-modeling, data-quality, data-security, data-warehouse, deployment, distributed-systems, elt, generative-models, indexing, llm-applications, master-data, metadata, model-operations, model-training, observers, os-internals, representation-learning, source-history, supply-chain-security, system-administration, transactions, versioning
 - **concept:** access-control, ci-cd, compatibility-contracts, concurrency-control, consistency-models, data-lineage, data-validation, decoding-strategies, entity-resolution, fault-tolerance, in-context-learning, knowledge-graph, learning-paradigms, linear-regression, metric-definition, parallel-decoding, partitioning, prefix-structures, probabilistic-structures, process-isolation, query-optimization, replication, retrieval-augmentation, scaling-laws, schema-evolution, search-trees, sequence-modeling, specification-gaming, stewardship-roles, stochastic-optimization, vector-quantization, write-optimization
-- **tech:** aws, bigquery, cloud-run, databricks, dbt, docker, fix-protocol, flink, git, github-actions, jwt, kafka, kubernetes, oauth, openid-connect, python, spark, terraform (seed list; open)
+- **tech:** aws, bigquery, cloud-run, databricks, dbt, docker, fix-protocol, flink, git, github-actions, jwt, kafka, kubernetes, oauth, openid-connect, postgresql, python, spark, terraform (seed list; open)
 - **type:** comparison, how-to, overview
 - **lifecycle:** needs-review, stub
 
@@ -133,6 +133,7 @@ Rules in SKILL.md (*`tech` is open*). Seed list — add a row once a second note
 | `kubernetes` | Kubernetes: control plane and node components, workload objects, scheduling, networking, storage |
 | `oauth` | The OAuth 2.0 and 2.1 authorization frameworks: grants, tokens, scopes, PKCE |
 | `openid-connect` | OpenID Connect: ID tokens, discovery, UserInfo, federation on OAuth 2.0 |
+| `postgresql` | PostgreSQL: its SQL dialect, system catalogs such as `information_schema`, row-level security, and extensions |
 | `python` | The Python language and CPython runtime: stdlib modules, interpreter behaviour |
 | `spark` | Apache Spark: execution model, Spark SQL, Structured Streaming |
 | `terraform` | HashiCorp Terraform and HCL: providers, modules, state, plan/apply |

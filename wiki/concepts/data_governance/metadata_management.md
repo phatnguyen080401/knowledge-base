@@ -2,7 +2,7 @@
 title: Metadata Management
 tags: [data-governance, metadata, data-lineage]
 created: 2026-09-22 09:11:46
-updated: 2026-10-21 14:23:04
+updated: 2026-12-07 21:25:27
 ---
 
 # Metadata Management
@@ -108,3 +108,4 @@ A catalog nobody opens still pays for itself if its metadata drives policy. This
 - [[concepts/data_architecture/semantic_layer|Semantic Layer]] — metric definitions are high-value business metadata, and the catalog is where their lineage is published
 - [[concepts/data_governance/data_security|Data Security]] — classification metadata is what drives masking, retention, and access policy automatically
 - [[concepts/data_engineering/dbt/dbt|dbt (Data Build Tool)]] — `manifest.json` and `catalog.json` are the richest technical metadata source in a typical warehouse stack
+- [[concepts/data_engineering/chapter_7_implementing_data_contracts|Implementing Data Contracts]] — a data contract spec is a data dictionary entry with teeth, compared against `information_schema` metadata on every pull request

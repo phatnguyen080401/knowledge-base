@@ -1,5 +1,11 @@
 # Activity Log
 
+- **2026-12-07 21:32:58** · maintain · Updated `[[concepts/data_engineering/chapter_7_implementing_data_contracts]]` — resolved its one open question against the chapter's source repo: detectors check contract-side only, so additive changes pass; dead repo link replaced; `needs-review` removed.
+
+- **2026-12-07 21:25:27** · maintain · Merged `[[concepts/data_engineering/data_contract_specification]]` into `[[concepts/data_engineering/chapter_7_implementing_data_contracts]]` — one summary note per ingested source, rewritten as summary plus key points; `json-schema` replaced `docker` under the four-tech cap; 1 link repointed. wiki-ingest, AGENTS.md §2–§4, and README now require one note per source.
+
+- **2026-12-07 19:33:06** · ingest · Created `[[concepts/data_engineering/chapter_7_implementing_data_contracts]]` and `[[concepts/data_engineering/data_contract_specification]]` — the book chapter's CI-enforced contract architecture and its spec format, split one concept per note; one inference recorded, tagged `needs-review`; `postgresql` seeded in taxonomy.md. Source: `raw/processed/chapter_7_implementing_data_contracts.md`.
+
 - **2026-11-17 22:01:12** · maintain · Updated `wiki/hot.md` — reformatted the isolation-levels route and folded in the 2026-10-26 17:27:35 question it had replaced; wiki-query now validates routes by heading existence instead of note `updated`, which had left every route stale.
 
 - **2026-11-16 23:12:53** · maintain · Updated 9 notes (e.g. `[[concepts/linux/standard_streams]]`, `[[concepts/devops/kubernetes/pod_sandbox]]`) — replaced the filler `deployment` topic on all Linux notes with new `os-internals`/`system-administration` topics and added the new `process-isolation` concept, linking namespace notes across `linux/` and `devops/`; user-approved, with tag-taxonomy and wiki-query rules amended.
