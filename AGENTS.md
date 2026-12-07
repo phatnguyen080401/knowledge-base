@@ -77,7 +77,7 @@ note `dbt.md` is optional) or a *sub-area subfolder* grouping notes by job or su
 | --- | --- | --- |
 | Folder name | `snake_case` of the `domain` tag | `databases/`, `data_engineering/dbt/` |
 | Concept filename | `snake_case.md`, singular, no dates, no numbering | `master_data_management.md` |
-| Ingested filename | A note created from a `raw/` source (a file, or a URL fetched into one) takes the source's filename in `snake_case`, extension dropped; further concepts split from the same source, and notes it only updates, keep concept names | `raw/dama_dmbok_ch11.md` → `dama_dmbok_ch11.md` |
+| Ingested filename | A note created from a `raw/` source (a file, or a URL fetched into one) takes the source's filename in `snake_case`, extension dropped; notes it only updates keep their names | `raw/dama_dmbok_ch11.md` → `dama_dmbok_ch11.md` |
 | `title` | Title Case, may include an acronym | `Master Data Management (MDM)` |
 | Asset filename | `snake_case`, prefixed by the related concept | `data_quality_dimensions.png` |
 | Wikilink | Full vault-relative path, always piped | `[[concepts/data_governance/data_quality\|Data Quality]]` |
@@ -86,7 +86,7 @@ note `dbt.md` is optional) or a *sub-area subfolder* grouping notes by job or su
 
 ## 3. Note Format
 
-One concept per note. Every file in `wiki/concepts/` follows this shape:
+One concept per note; an ingested note instead summarizes one source (§4). Every file in `wiki/concepts/` follows this shape:
 
 ```markdown
 ---
@@ -143,10 +143,11 @@ A standalone one- or two-sentence definition linking the parent concept, such as
 ## 4. Ingesting from `raw/`
 
 Follow [`wiki-ingest`](.skill/wiki-ingest/SKILL.md), which holds the steps. Invariants: read each
-source in full; never create a near-duplicate, and ask when overlap is ambiguous or the source's own
-subject already has a page; the source's knowledge goes only into new notes, and an existing note
-changes only by gaining a `## Related Concepts` link to one (and its `updated`); conflicts are
-recorded in the new note; a source is archived to `raw/processed/` only after its notes are written
+source in full and compile it into exactly **one** summary note, however many concepts it holds;
+never create a near-duplicate, and ask when overlap is ambiguous or the source's own
+subject already has a page; the source's knowledge goes only into that note, and an existing note
+changes only by gaining a `## Related Concepts` link to it (and its `updated`); conflicts are
+recorded in the new note; a source is archived to `raw/processed/` only after its note is written
 and linked. A direct request with no file or URL follows [`wiki-create`](.skill/wiki-create/SKILL.md).
 
 ## 5. Answering Questions

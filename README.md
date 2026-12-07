@@ -2,7 +2,7 @@
 
 A personal, agent-maintained wiki of **compiled** knowledge — plain markdown, no database, no build step, no plugins.
 
-Raw material (articles, papers, notes, transcripts, web pages) goes in. An AI agent reads it, splits it into atomic concept notes, links each one to what the vault already knows, and updates the index and activity log. What comes out is a wiki you can read start to finish, not a pile of clippings you have to re-read.
+Raw material (articles, papers, notes, transcripts, web pages) goes in. An AI agent reads it, compiles each source into one summary note of its core points, links it to what the vault already knows, and updates the index and activity log. What comes out is a wiki you can read start to finish, not a pile of clippings you have to re-read.
 
 Inspired by [Andrej Karpathy's `llm-wiki` concept](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) and the "AI second brain" pattern.
 
@@ -12,11 +12,11 @@ Inspired by [Andrej Karpathy's `llm-wiki` concept](https://gist.github.com/karpa
 
 Most note systems *accumulate*. You save an article, tag it, and hope to find it again. The knowledge stays scattered across the sources it arrived in.
 
-This vault *compiles*. There is exactly one page per concept: the agent searches before it writes, and asks you rather than create a near-duplicate. A source is rewritten into new concept notes that link to the pages they build on, so many sources never erode one shared note. Direct requests and answered questions merge into the existing page, which is rewritten as understanding deepens.
+This vault *compiles*. There is exactly one page per concept: the agent searches before it writes, and asks you rather than create a near-duplicate. A source is rewritten into one new summary note that links to the pages it builds on, so many sources never erode one shared note. Direct requests and answered questions merge into the existing page, which is rewritten as understanding deepens.
 
 | | Typical note vault | This vault |
 | --- | --- | --- |
-| New source | Saved as one note shaped like the source | Split into atomic concept notes, linked to what the vault already holds |
+| New source | Saved as one note shaped like the source | Rewritten as one summary note of its core points, linked to what the vault already holds |
 | Same topic twice | Two notes, slowly diverging | Searched first; overlap becomes a question, never a duplicate |
 | Organization | Folders + tags + search | Wikilinks + a curated index |
 | Raw text | Kept verbatim beside the notes | Rewritten into notes; the original archived in `raw/processed/` |
@@ -44,7 +44,7 @@ flowchart LR
 
 | Workflow | Skill | What happens |
 | --- | --- | --- |
-| **Ingest** | `wiki-ingest` | A file in `raw/` or a URL (a paper is downloaded as its PDF) → read it in full → split into concepts → **search the vault first** → create new notes and link them both ways → archive the source → update index and log |
+| **Ingest** | `wiki-ingest` | A file in `raw/` or a URL (a paper is downloaded as its PDF) → read it in full → find its core points → **search the vault first** → create one summary note and link it both ways → archive the source → update index and log |
 | **Create** | `wiki-create` | A note you ask for directly with no source file: search, then create or expand the existing page |
 | **Answer** | `wiki-query` | Check `hot.md` for a route from a past question, else read `INDEX.md` → read only the sections needed → answer **with citations** → file anything new back |
 | **Maintain** | `wiki-maintain` | Rename, move, merge, split, or delete — every inbound link repointed, index and log kept in sync |
