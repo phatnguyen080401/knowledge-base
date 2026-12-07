@@ -1,5 +1,9 @@
 # Activity Log
 
+- **2026-12-07 21:44:20** · maintain · Expanded `[[concepts/data_engineering/schema_evolution]]` — added a worked Avro example, per-format code, mode and enforcement-point trade-offs, strategies for resolving breaking changes, and a failure-and-fix table, per user.
+
+- **2026-12-07 21:39:03** · maintain · Created `[[concepts/data_engineering/schema_evolution]]` — backward vs. forward compatibility, which changes each allows, transitivity, and how formats and table formats implement it; linked from the SemVer and Kafka notes.
+
 - **2026-12-07 21:32:58** · maintain · Updated `[[concepts/data_engineering/chapter_7_implementing_data_contracts]]` — resolved its one open question against the chapter's source repo: detectors check contract-side only, so additive changes pass; dead repo link replaced; `needs-review` removed.
 
 - **2026-12-07 21:25:27** · maintain · Merged `[[concepts/data_engineering/data_contract_specification]]` into `[[concepts/data_engineering/chapter_7_implementing_data_contracts]]` — one summary note per ingested source, rewritten as summary plus key points; `json-schema` replaced `docker` under the four-tech cap; 1 link repointed. wiki-ingest, AGENTS.md §2–§4, and README now require one note per source.

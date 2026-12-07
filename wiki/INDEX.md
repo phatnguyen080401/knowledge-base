@@ -74,6 +74,7 @@ Folder: `wiki/concepts/data_engineering/`
 
 - [[concepts/data_engineering/bigquery_cost_monitoring|BigQuery Usage and Cost Monitoring]] — per-job cost attribution from `INFORMATION_SCHEMA`, plus the controls those measurements justify.
 - [[concepts/data_engineering/chapter_7_implementing_data_contracts|Implementing Data Contracts]] — summary of the book chapter: the four components, the JSON Schema contract spec, metadata-only CI checks, the producer's violation workflow, ODCS.
+- [[concepts/data_engineering/schema_evolution|Schema Evolution]] — backward/forward/full compatibility, worked Avro example, mode trade-offs, Avro/Protobuf/JSON Schema/Iceberg/Delta, expand-contract, resolving breaks, failures.
 - [[concepts/data_engineering/stateful_vs_stateless_stream_processing|Stateful vs. Stateless Stream Processing]] — comparison: operator kinds, hidden state, keyed/broadcast state, backends, co-partitioning, rescaling, watermarks, checkpoints, exactly-once; Flink, Kafka Streams, Spark.
 - [[concepts/data_engineering/workflow_orchestration|Workflow Orchestration]] — scheduling, sequencing, retrying, and backfilling pipeline tasks as a cross-system DAG; Airflow, Dagster. **Stub.**
 
